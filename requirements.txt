@@ -1,0 +1,19 @@
+torch>=2.2
+torchaudio>=2.2
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+pyyaml
+soundfile
+librosa>=0.10
+pesq
+pystoi
+audioseal
+wavmark
+encodec
+adversarial-robustness-toolbox
+# optional, only for --ai (Demucs source separation, FreeVC voice conversion)
+# demucs
+# TTS==0.22.0
